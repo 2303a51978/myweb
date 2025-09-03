@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Profile</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            width: 80%;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: white;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+        }
+
+        .profile-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .profile-photo {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-right: 20px;
+            border: 3px solid #ddd;
+        }
+
+        .profile-header h1 {
+            font-size: 24px;
+            color: #333;
+            margin: 0;
+        }
+
+        .profile-info {
+            font-size: 16px;
+            color: #555;
+            margin: 15px 0;
+        }
+
+        .profile-info label {
+            font-weight: bold;
+        }
+
+        .edit-button {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            text-align: center;
+            display: inline-block;
+            text-decoration: none;
+        }
+
+        .edit-button:hover {
+            background-color: #45a049;
+        }
+
+        .bio {
+            margin-top: 20px;
+        }
+
+        .bio label {
+            font-weight: bold;
+        }
+
+        .bio p {
+            font-size: 16px;
+            color: #555;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <!-- Profile Header -->
+        <div class="profile-header">
+            <img src="your-photo.jpg" alt="Profile Photo" class="profile-photo">
+            <div>
+                <h1>John Doe</h1>
+                <p>Email: john.doe@example.com</p>
+            </div>
+        </div>
+
+        <!-- Profile Information -->
+        <div class="profile-info">
+            <label for="name">Name: </label>
+            <p>John Doe</p>
+            <label for="email">Email: </label>
+            <p>john.doe@example.com</p>
+        </div>
+
+        <!-- Edit Button -->
+        <a href="edit-profile.html" class="edit-button">Edit Profile</a>
+
+        <!-- Bio Section -->
+        <div class="bio">
+            <label for="bio">Bio: </label>
+            <p>
+                Hello, I'm John Doe, a web developer based in New York. I specialize in front-end development and enjoy
+                creating user-friendly websites. In my free time, I love traveling and exploring new technologies.
+            </p>
+        </div>
+    </div>
+
+</body>
+
+</html>
